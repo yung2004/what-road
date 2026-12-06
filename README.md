@@ -5,6 +5,16 @@ Hop forward through roads, rivers and railways, ride logs, collect coins and bea
 score. Six cube pets are selectable; the polar bear turns every run into a snowscape with
 falling snow, a winter sky and snow-covered grass.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/menu.jpg" width="32%" alt="Pet selection menu with the polar bear selected">
+  <img src="docs/screenshots/gameplay-day.jpg" width="32%" alt="Fox gameplay on a sunny day">
+  <img src="docs/screenshots/gameplay-snow.jpg" width="32%" alt="Polar bear gameplay in the snow theme">
+</p>
+
+<p align="center"><em>Menu · Sunny run · Polar snow run</em></p>
+
 ## Play locally
 
 ```bash
